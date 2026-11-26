@@ -433,8 +433,13 @@ binds {
 
     Mod+H     { focus-column-left; }
 	Mod+L     { focus-column-right; }
-	Mod+K     { focus-window-or-workspace-up; }
-    Mod+J     { focus-window-or-workspace-down; }
+	Mod+K     { focus-workspace-up; }
+    Mod+J     { focus-workspace-down; }
+
+	// Mod+Alt+K     { focus-window-up-or-bottom; }
+    // Mod+Alt+J     { focus-window-down-or-top; }
+	Mod+Alt+K     { focus-window-up; }
+    Mod+Alt+J     { focus-window-down; }
 
     Mod+Shift+H     { consume-or-expel-window-left;  }
 	Mod+Shift+L     { consume-or-expel-window-right;  }

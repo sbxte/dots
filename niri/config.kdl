@@ -651,5 +651,5 @@ binds {
     Mod+Shift+P { power-off-monitors; }
 
 	// Lock the screen using hyprlock
-	Mod+Alt+L { spawn "systemctl" "start" "--user" "hyprlock"; }
+	Mod+Ctrl+Alt+L { spawn "systemctl" "start" "--user" "hyprlock"; }
 }

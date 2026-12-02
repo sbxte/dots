@@ -179,6 +179,8 @@ alias kicat="kitty +icat"
 alias wlc="wl-copy"
 alias wlp="wl-paste"
 
+alias pwc="pwd | wl-copy"
+
 bindkey "^[[1;5C" forward-word
 bindkey "^[[1;5D" backward-word
 
